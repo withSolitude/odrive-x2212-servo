@@ -1,0 +1,7 @@
+STEP  : os=0.52 tr=52.5 ts=192.0 ess=0.0577 iqpk=22.95
+STEP+c: os=0.18 tr=53.2 ts=171.8 ess=0.0437 iqpk=23.81
+SINE  : 1.369 -> 0.508 deg (-63%)
+LOW10 : 586% -> 82%, pp 6.138/0.859, errpp 2.630/0.381 deg
+DIST  : dev=10.37 deg, iq step=8.70 A
+RATED : iq=7.83 vd=-0.77 vq=2.81 |v|=2.91 m=0.210 Pin=33.0 Pm=20.8 Pcu=12.2 eff=62.9
+LIMIT : nmax=5054 iqpk=7.4 umax=0.278
