@@ -17,3 +17,8 @@ data/exp/*.npy
 .preview*/
 *.tmp
 .commit_msg.txt
+# third-party firmware copy
+real/
+# scratch scripts
+_*.py
+_gh*.ps1
