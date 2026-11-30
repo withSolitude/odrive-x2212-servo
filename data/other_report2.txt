@@ -1,0 +1,316 @@
+
+=========== x2212_6MOSFET_Inverter.slx ===========
+distinct BlockTypes: 10
+   DataTypeConversion     x12
+   Gain                   x6
+   Logic                  x12
+   Mux                    x5
+   RelationalOperator     x3
+   Scope                  x8
+   SimscapeBlock          x22
+   Sin                    x3
+   SubSystem              x16
+   TransportDelay         x6
+-- masked blocks --
+   DC Voltage Source          [DC Voltage Source]
+   Electrical Reference       [Electrical Reference]
+   La                         [Inductor]
+   Lb                         [Inductor]
+   Lc                         [Inductor]
+   PS-Simulink
+Converter      [PS-Simulink
+Converter]
+   PS-Simulink
+Converter1     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter2     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter3     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter4     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter5     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter6     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter7     [PS-Simulink
+Converter]
+   PWM_Carrier                [Repeating table]
+   Q1_A_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q2_A_L                     [MOSFET
+(Ideal,
+Switching)]
+   Q3_B_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q4_B_L                     [MOSFET
+(Ideal,
+Switching)]
+   Q5_C_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q6_C_L                     [MOSFET
+(Ideal,
+Switching)]
+   Ra                         [Resistor]
+   Rb                         [Resistor]
+   Rc                         [Resistor]
+   Sensor_Ia                  [Current Sensor]
+   Sensor_Ib                  [Current Sensor]
+   Sensor_Ic                  [Current Sensor]
+   Sensor_Idc                 [Current Sensor]
+   Sensor_Ua                  [Voltage Sensor]
+   Sensor_Ub                  [Voltage Sensor]
+   Sensor_Uc                  [Voltage Sensor]
+   Sensor_Voltage             [Voltage Sensor]
+   ...
+
+=========== x2212_6MOSFET_PMSM.slx ===========
+distinct BlockTypes: 10
+   DataTypeConversion     x12
+   Gain                   x8
+   Logic                  x12
+   Mux                    x5
+   RelationalOperator     x3
+   Scope                  x10
+   SimscapeBlock          x19
+   Sin                    x3
+   SubSystem              x18
+   TransportDelay         x6
+-- masked blocks --
+   DC Voltage Source          [DC Voltage Source]
+   Electrical Reference       [Electrical Reference]
+   Ideal Rotational
+Motion Sensor [Ideal Rotational
+Motion Sensor]
+   Mechanical
+Rotational Reference [Mechanical
+Rotational Reference]
+   PS-Simulink
+Converter      [PS-Simulink
+Converter]
+   PS-Simulink
+Converter1     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter2     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter3     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter4     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter5     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter6     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter7     [PS-Simulink
+Converter]
+   PWM_Carrier                [Repeating table]
+   Position_Converter         [PS-Simulink
+Converter]
+   Q1_A_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q2_A_L                     [MOSFET
+(Ideal,
+Switching)]
+   Q3_B_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q4_B_L                     [MOSFET
+(Ideal,
+Switching)]
+   Q5_C_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q6_C_L                     [MOSFET
+(Ideal,
+Switching)]
+   Sensor_Ia                  [Current Sensor]
+   Sensor_Ib                  [Current Sensor]
+   Sensor_Ic                  [Current Sensor]
+   Sensor_Idc                 [Current Sensor]
+   Sensor_Ua                  [Voltage Sensor]
+   Sensor_Ub                  [Voltage Sensor]
+   Sensor_Uc                  [Voltage Sensor]
+   Sensor_Voltage             [Voltage Sensor]
+   Simulink-PS
+Converter      [Simulink-PS
+Converter]
+   Simulink-PS
+Converter1     [Simulink-PS
+Converter]
+   Simulink-PS
+Converter2     [Simulink-PS
+Converter]
+   ...
+
+=========== x2212_6MOSFET_SPWM.slx ===========
+distinct BlockTypes: 10
+   DataTypeConversion     x12
+   Gain                   x6
+   Logic                  x12
+   Mux                    x5
+   RelationalOperator     x3
+   Scope                  x8
+   SimscapeBlock          x22
+   Sin                    x3
+   SubSystem              x16
+   TransportDelay         x6
+-- masked blocks --
+   DC Voltage Source          [DC Voltage Source]
+   Electrical Reference       [Electrical Reference]
+   La                         [Inductor]
+   Lb                         [Inductor]
+   Lc                         [Inductor]
+   PS-Simulink
+Converter      [PS-Simulink
+Converter]
+   PS-Simulink
+Converter1     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter2     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter3     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter4     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter5     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter6     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter7     [PS-Simulink
+Converter]
+   PWM_Carrier                [Repeating table]
+   Q1_A_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q2_A_L                     [MOSFET
+(Ideal,
+Switching)]
+   Q3_B_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q4_B_L                     [MOSFET
+(Ideal,
+Switching)]
+   Q5_C_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q6_C_L                     [MOSFET
+(Ideal,
+Switching)]
+   Ra                         [Resistor]
+   Rb                         [Resistor]
+   Rc                         [Resistor]
+   Sensor_Ia                  [Current Sensor]
+   Sensor_Ib                  [Current Sensor]
+   Sensor_Ic                  [Current Sensor]
+   Sensor_Idc                 [Current Sensor]
+   Sensor_Ua                  [Voltage Sensor]
+   Sensor_Ub                  [Voltage Sensor]
+   Sensor_Uc                  [Voltage Sensor]
+   Sensor_Voltage             [Voltage Sensor]
+   ...
+
+=========== x2212_6MOSFET_StaticTest.slx ===========
+distinct BlockTypes: 5
+   Constant               x6
+   Mux                    x2
+   Scope                  x4
+   SimscapeBlock          x22
+   SubSystem              x15
+-- masked blocks --
+   DC Voltage Source          [DC Voltage Source]
+   Electrical Reference       [Electrical Reference]
+   La                         [Inductor]
+   Lb                         [Inductor]
+   Lc                         [Inductor]
+   PS-Simulink
+Converter      [PS-Simulink
+Converter]
+   PS-Simulink
+Converter1     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter2     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter3     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter4     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter5     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter6     [PS-Simulink
+Converter]
+   PS-Simulink
+Converter7     [PS-Simulink
+Converter]
+   Q1_A_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q2_A_L                     [MOSFET
+(Ideal,
+Switching)]
+   Q3_B_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q4_B_L                     [MOSFET
+(Ideal,
+Switching)]
+   Q5_C_H                     [MOSFET
+(Ideal,
+Switching)]
+   Q6_C_L                     [MOSFET
+(Ideal,
+Switching)]
+   Ra                         [Resistor]
+   Rb                         [Resistor]
+   Rc                         [Resistor]
+   Sensor_Ia                  [Current Sensor]
+   Sensor_Ib                  [Current Sensor]
+   Sensor_Ic                  [Current Sensor]
+   Sensor_Idc                 [Current Sensor]
+   Sensor_Ua                  [Voltage Sensor]
+   Sensor_Ub                  [Voltage Sensor]
+   Sensor_Uc                  [Voltage Sensor]
+   Sensor_Voltage             [Voltage Sensor]
+   Simulink-PS
+Converter      [Simulink-PS
+Converter]
+   ...
+
+=========== x2212_PMSM_Model.slx ===========
+distinct BlockTypes: 8
+   Constant               x2
+   Gain                   x12
+   Integrator             x4
+   Mux                    x2
+   Product                x2
+   Scope                  x5
+   Step                   x2
+   Sum                    x4
+-- masked blocks --

@@ -1,0 +1,7 @@
+hook Scope_ABC_Current fail: 输入参数的类型不匹配
+hook Scope_Position fail: 输入参数的类型不匹配
+hook Scope_Speed fail: 输入参数的类型不匹配
+wall=14.1
+TW_Scope_Position      min=         0 max=         0 last=         0
+TW_Scope_Speed         min=         0 max=         0 last=         0
+TW_Scope_ABC_Current   min=         0 max=         0 last=         0

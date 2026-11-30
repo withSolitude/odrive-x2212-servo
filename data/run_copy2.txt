@@ -1,0 +1,25 @@
+Rs=0.1253 Ld=16.92e-6 J=2e-5
+scopes=10
+add TW_Current_Idc_1 fail: 输入参数的类型不匹配
+add TW_Scope_ABC_Current_1 fail: 输入参数的类型不匹配
+add TW_Scope_ABC_Voltage_1 fail: 输入参数的类型不匹配
+add TW_Scope_Carrier_1 fail: 输入参数的类型不匹配
+add TW_Scope_Gates_1 fail: 输入参数的类型不匹配
+add TW_Scope_PWM_1 fail: 输入参数的类型不匹配
+add TW_Scope_Position_1 fail: 输入参数的类型不匹配
+add TW_Scope_ShootThrough_1 fail: 输入参数的类型不匹配
+add TW_Scope_Speed_1 fail: 输入参数的类型不匹配
+add TW_Voltage_1 fail: 输入参数的类型不匹配
+run...
+wall=15.7 s
+vars=12
+[TW_Current_Idc_1      ] n=     1 min=         0 max=         0 last=         0
+[TW_Scope_ABC_Current_1] n=     1 min=         0 max=         0 last=         0
+[TW_Scope_ABC_Voltage_1] n=     1 min=         0 max=         0 last=         0
+[TW_Scope_Carrier_1    ] n= 53033 min=        -1 max=         1 last=        -1
+[TW_Scope_Gates_1      ] n= 53033 min=         0 max=         1 last=         0
+[TW_Scope_PWM_1        ] n= 53033 min=         0 max=         1 last=         1
+[TW_Scope_Position_1   ] n= 53033 min=-5.007e-05 max= 8.053e-37 last=-5.007e-05
+[TW_Scope_ShootThrough_1] n=     1 min=         0 max=         0 last=         0
+[TW_Scope_Speed_1      ] n= 53033 min=  -0.00358 max=  6.18e-33 last= -0.003579
+[TW_Voltage_1          ] n= 53033 min=        24 max=        24 last=        24

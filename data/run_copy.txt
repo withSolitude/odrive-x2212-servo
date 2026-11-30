@@ -1,0 +1,12 @@
+name set fail 1: Scope block 没有名为 'DataLoggingName' 的参数
+name set fail 2: Scope block 没有名为 'DataLoggingName' 的参数
+name set fail 3: Scope block 没有名为 'DataLoggingName' 的参数
+name set fail 4: Scope block 没有名为 'DataLoggingName' 的参数
+name set fail 5: Scope block 没有名为 'DataLoggingName' 的参数
+name set fail 6: Scope block 没有名为 'DataLoggingName' 的参数
+name set fail 7: Scope block 没有名为 'DataLoggingName' 的参数
+name set fail 8: Scope block 没有名为 'DataLoggingName' 的参数
+name set fail 9: Scope block 没有名为 'DataLoggingName' 的参数
+name set fail 10: Scope block 没有名为 'DataLoggingName' 的参数
+scopes=10 nameset=0
+SIM FAIL: 在 'm_copy/Scope_Gates' 和 'm_copy/Current_Idc' 中指定了重复的数据记录变量名称 'ScopeData3'

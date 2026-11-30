@@ -1,0 +1,4 @@
+total blocks 96
+Sine_A: A=0.02 f=2*pi*50 ph=0
+Sine_B: A=0.02 f=2*pi*50 ph=-2*pi/3
+Sine_C: A=0.02 f=2*pi*50 ph=2*pi/3

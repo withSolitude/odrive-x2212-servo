@@ -1,0 +1,29 @@
+AND_A_H                [Logic                 ] DTC_A_H -> Data Type Conversion
+AND_A_L                [Logic                 ] DTC_A_L -> Check_A
+AND_B_H                [Logic                 ] DTC_A_H1 -> Data Type Conversion2
+AND_B_L                [Logic                 ] DTC_A_L1 -> Data Type Conversion3
+AND_C_H                [Logic                 ] DTC_A_H2 -> Data Type Conversion4
+AND_C_L                [Logic                 ] DTC_A_L2 -> Data Type Conversion5
+Check_A                [Logic                 ] AND_A_H -> Mux4
+Check_B                [Logic                 ] AND_B_H -> Mux4
+Check_C                [Logic                 ] AND_C_H -> Mux4
+Compare_A              [RelationalOperator    ] Sine_A -> NOT_A
+Compare_B              [RelationalOperator    ] Sine_B -> NOT_A1
+Compare_C              [RelationalOperator    ] Sine_C -> NOT_A2
+Gain                   [Gain                  ] Data Type Conversion -> Simulink-PS
+Converter
+Gain1                  [Gain                  ] Data Type Conversion1 -> Simulink-PS
+Converter1
+Gain2                  [Gain                  ] Data Type Conversion2 -> Simulink-PS
+Converter2
+Gain3                  [Gain                  ] Data Type Conversion3 -> Simulink-PS
+Converter3
+Gain4                  [Gain                  ] Data Type Conversion4 -> Simulink-PS
+Converter4
+Gain5                  [Gain                  ] Data Type Conversion5 -> Simulink-PS
+Converter5
+NOT_A                  [Logic                 ] Compare_A -> DTC_A_L
+NOT_A1                 [Logic                 ] Compare_B -> DTC_A_L1
+NOT_A2                 [Logic                 ] Compare_C -> DTC_A_L2
+Rad2Deg                [Gain                  ] Position_Converter -> Scope_Position
+Rad2RPM                [Gain                  ] Speed_Converter -> Scope_Speed

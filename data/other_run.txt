@@ -1,0 +1,10 @@
+
+==== x2212_6MOSFET_PMSM.slx ====
+StopTime=0.004
+SIM OK  wall=22.1 s
+tout: 50753 pts, 0 .. 0.004
+
+==== x2212_PMSM_Model.slx ====
+StopTime=0.25
+SIM OK  wall=0.2 s
+tout: 2504 pts, 0 .. 0.25

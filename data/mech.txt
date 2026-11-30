@@ -1,0 +1,18 @@
+Inport: 0 ports
+Outport: 0 ports
+Enable: 0 ports
+Trigger: 0 ports
+State: 0 ports
+LConn: 3 ports
+   [1] -> Sensor_Ia
+   [2] -> Sensor_Ib
+   [3] -> Sensor_Ic
+RConn: 2 ports
+   [1] -> Ideal Rotational Motion Sensor
+   [2] -> ?
+Ifaction: 0 ports
+Reset: 0 ports
+Event: 0 ports
+-- mechanical blocks --
+   Ideal Rotational Motion Sensor foundation.mechanical.sensors.angular_velocity
+   Mechanical Rotational Reference foundation.mechanical.rotational.reference

@@ -1,0 +1,23 @@
+scopes=10
+  TW_Current_Idc_1 fail: 输入参数的类型不匹配
+  TW_Scope_ABC_Current_1 fail: 输入参数的类型不匹配
+  TW_Scope_ABC_Voltage_1 fail: 输入参数的类型不匹配
+  TW_Scope_Carrier_1 fail: 输入参数的类型不匹配
+  TW_Scope_Gates_1 fail: 输入参数的类型不匹配
+  TW_Scope_PWM_1 fail: 输入参数的类型不匹配
+  TW_Scope_Position_1 fail: 输入参数的类型不匹配
+  TW_Scope_ShootThrough_1 fail: 输入参数的类型不匹配
+  TW_Scope_Speed_1 fail: 输入参数的类型不匹配
+  TW_Voltage_1 fail: 输入参数的类型不匹配
+TW made=0
+wall=14.2 s
+[Current_Idc_1           ] n=     1 min=         0 max=         0 mean=         0 last=         0
+[Scope_ABC_Current_1     ] n=     1 min=         0 max=         0 mean=         0 last=         0
+[Scope_ABC_Voltage_1     ] n=     1 min=         0 max=         0 mean=         0 last=         0
+[Scope_Carrier_1         ] n=     1 min=         0 max=         0 mean=         0 last=         0
+[Scope_Gates_1           ] n=     1 min=         0 max=         0 mean=         0 last=         0
+[Scope_PWM_1             ] n=     1 min=         0 max=         0 mean=         0 last=         0
+[Scope_Position_1        ] n=     1 min=         0 max=         0 mean=         0 last=         0
+[Scope_ShootThrough_1    ] n=     1 min=         0 max=         0 mean=         0 last=         0
+[Scope_Speed_1           ] n=     1 min=         0 max=         0 mean=         0 last=         0
+[Voltage_1               ] n=     1 min=         0 max=         0 mean=         0 last=         0

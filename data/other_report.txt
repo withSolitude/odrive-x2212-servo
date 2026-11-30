@@ -1,0 +1,205 @@
+
+================ x2212_6MOSFET_Inverter.slx ================
+solver=ode23t Variable-step stop=0.04
+blocks=0
+subsystems=16
+    [1] PS-Simulink
+Converter
+    [2] PS-Simulink
+Converter1
+    [3] PS-Simulink
+Converter2
+    [4] PS-Simulink
+Converter3
+    [5] PS-Simulink
+Converter4
+    [6] PS-Simulink
+Converter5
+    [7] PS-Simulink
+Converter6
+    [8] PS-Simulink
+Converter7
+    [9] PWM_Carrier
+    [10] Simulink-PS
+Converter
+    [11] Simulink-PS
+Converter1
+    [12] Simulink-PS
+Converter2
+    [13] Simulink-PS
+Converter3
+    [14] Simulink-PS
+Converter4
+    [15] Simulink-PS
+Converter5
+    [16] Solver
+Configuration
+-- Gains (6)
+    Gain                         = 5
+    Gain1                        = 5
+    Gain2                        = 5
+    Gain3                        = 5
+    Gain4                        = 5
+    Gain5                        = 5
+-- Constants (0)
+[closed]
+
+================ x2212_6MOSFET_PMSM.slx ================
+solver=ode23t Variable-step stop=0.004
+blocks=0
+subsystems=18
+    [1] PS-Simulink
+Converter
+    [2] PS-Simulink
+Converter1
+    [3] PS-Simulink
+Converter2
+    [4] PS-Simulink
+Converter3
+    [5] PS-Simulink
+Converter4
+    [6] PS-Simulink
+Converter5
+    [7] PS-Simulink
+Converter6
+    [8] PS-Simulink
+Converter7
+    [9] PWM_Carrier
+    [10] Position_Converter
+    [11] Simulink-PS
+Converter
+    [12] Simulink-PS
+Converter1
+    [13] Simulink-PS
+Converter2
+    [14] Simulink-PS
+Converter3
+    [15] Simulink-PS
+Converter4
+    [16] Simulink-PS
+Converter5
+    [17] Solver
+Configuration
+    [18] Speed_Converter
+-- Gains (8)
+    Gain                         = 5
+    Gain1                        = 5
+    Gain2                        = 5
+    Gain3                        = 5
+    Gain4                        = 5
+    Gain5                        = 5
+    Rad2Deg                      = 180/pi
+    Rad2RPM                      = 60/(2*pi)
+-- Constants (0)
+[closed]
+
+================ x2212_6MOSFET_SPWM.slx ================
+solver=ode23t Variable-step stop=0.04
+blocks=0
+subsystems=16
+    [1] PS-Simulink
+Converter
+    [2] PS-Simulink
+Converter1
+    [3] PS-Simulink
+Converter2
+    [4] PS-Simulink
+Converter3
+    [5] PS-Simulink
+Converter4
+    [6] PS-Simulink
+Converter5
+    [7] PS-Simulink
+Converter6
+    [8] PS-Simulink
+Converter7
+    [9] PWM_Carrier
+    [10] Simulink-PS
+Converter
+    [11] Simulink-PS
+Converter1
+    [12] Simulink-PS
+Converter2
+    [13] Simulink-PS
+Converter3
+    [14] Simulink-PS
+Converter4
+    [15] Simulink-PS
+Converter5
+    [16] Solver
+Configuration
+-- Gains (6)
+    Gain                         = 5
+    Gain1                        = 5
+    Gain2                        = 5
+    Gain3                        = 5
+    Gain4                        = 5
+    Gain5                        = 5
+-- Constants (0)
+[closed]
+
+================ x2212_6MOSFET_StaticTest.slx ================
+solver=ode23t Variable-step stop=0.01
+blocks=0
+subsystems=15
+    [1] PS-Simulink
+Converter
+    [2] PS-Simulink
+Converter1
+    [3] PS-Simulink
+Converter2
+    [4] PS-Simulink
+Converter3
+    [5] PS-Simulink
+Converter4
+    [6] PS-Simulink
+Converter5
+    [7] PS-Simulink
+Converter6
+    [8] PS-Simulink
+Converter7
+    [9] Simulink-PS
+Converter
+    [10] Simulink-PS
+Converter1
+    [11] Simulink-PS
+Converter2
+    [12] Simulink-PS
+Converter3
+    [13] Simulink-PS
+Converter4
+    [14] Simulink-PS
+Converter5
+    [15] Solver
+Configuration
+-- Gains (0)
+-- Constants (6)
+    Gate_Q1                      = 5
+    Gate_Q2                      = 0
+    Gate_Q3                      = 0
+    Gate_Q4                      = 5
+    Gate_Q5                      = 0
+    Gate_Q6                      = 0
+[closed]
+
+================ x2212_PMSM_Model.slx ================
+solver=VariableStepAuto Variable-step stop=0.25
+blocks=0
+subsystems=0
+-- Gains (12)
+    B                            = 0.00001
+    Inv_J                        = 200000
+    Inv_Ld                       = 12500
+    Inv_Lq                       = 12500
+    Ld                           = 0.00008
+    Lq                           = 0.00008
+    Pole_Pairs                   = 7
+    Rad2Deg                      = 57.2957795
+    Rad2RPM                      = 9.5492966
+    Rs_D                         = 0.08
+    Rs_Q                         = 0.08
+    Torque_Kt                    = 0.008442
+-- Constants (2)
+    Flux_Psi                     = 0.000804
+    Ud_Constant                  = 0
+[closed]
